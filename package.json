@@ -41,7 +41,7 @@
     "@react-email/components": "^1.0.12",
     "@react-email/render": "^2.0.8",
     "ai": "^5.0.188",
-    "better-auth": "^1.6.17",
+    "better-auth": "^1.7.7",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "drizzle-orm": "^0.45.2",
